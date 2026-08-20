@@ -1,0 +1,2 @@
+CompileFlags:
+  Add: ["-DMSL_IMPLEMENT", "-DT=int"]
